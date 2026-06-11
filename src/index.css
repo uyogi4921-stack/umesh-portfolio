@@ -1,0 +1,163 @@
+@import "tailwindcss";
+
+@theme {
+  --color-surface: #0c0c0c;
+  --color-card: #141414;
+  --color-line: #262626;
+  --color-muted: #8a8f98;
+  --font-sans: "Kanit", system-ui, -apple-system, sans-serif;
+}
+
+:root {
+  --gradient-chrome: linear-gradient(180deg, #646973 0%, #bbccd7 100%);
+  --gradient-accent: linear-gradient(90deg, #8b5cf6 0%, #d946ef 50%, #f97316 100%);
+  --duration-fast: 150ms;
+  --duration-normal: 300ms;
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-surface);
+  color: #e6e6e6;
+  font-family: var(--font-sans);
+  overflow-wrap: normal;
+  word-break: normal;
+  -webkit-font-smoothing: antialiased;
+}
+
+section[id] {
+  scroll-margin-top: 80px;
+}
+
+/* Chrome / silver gradient display text */
+.hero-heading,
+.chrome-text {
+  background: var(--gradient-chrome);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.hero-heading {
+  font-size: clamp(3rem, 13vw, 14rem);
+  white-space: nowrap;
+  line-height: 1;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+
+/* Full-bleed hero portrait. The square source image gets vertically cropped
+   by object-cover; the wider the viewport, the larger the crop, so the
+   object-position is stepped by aspect ratio to keep the head fully in
+   frame with the headline crossing at chest level. */
+.hero-portrait {
+  object-position: 50% 94%;
+}
+
+@media (min-aspect-ratio: 7/5) {
+  .hero-portrait {
+    object-position: 50% 72%;
+  }
+}
+
+@media (min-aspect-ratio: 8/5) {
+  .hero-portrait {
+    object-position: 50% 61%;
+  }
+}
+
+@media (min-aspect-ratio: 16/9) {
+  .hero-portrait {
+    object-position: 50% 54%;
+  }
+}
+
+@media (min-aspect-ratio: 2/1) {
+  .hero-portrait {
+    object-position: 50% 46%;
+  }
+}
+
+/* Portrait viewports show the full image height — no crop to manage. */
+@media (max-aspect-ratio: 1/1) {
+  .hero-portrait {
+    object-position: 50% 50%;
+  }
+}
+
+/* Vignette over the full-bleed hero portrait: darkens the edges and fades
+   the bottom into the page background so the avatar melts into #0C0C0C. */
+.hero-vignette {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(12, 12, 12, 0.6) 0%,
+      rgba(12, 12, 12, 0) 22%,
+      rgba(12, 12, 12, 0) 55%,
+      rgba(12, 12, 12, 0.85) 82%,
+      #0c0c0c 100%
+    ),
+    radial-gradient(
+      ellipse 90% 80% at 50% 38%,
+      rgba(12, 12, 12, 0) 55%,
+      rgba(12, 12, 12, 0.75) 100%
+    );
+}
+
+/* Purple → magenta → orange accent */
+.gradient-btn {
+  background: var(--gradient-accent);
+  transition: filter var(--duration-fast) ease, transform var(--duration-fast) var(--ease-out-expo);
+}
+
+.gradient-btn:hover {
+  filter: brightness(1.15);
+}
+
+/* Infinite right-to-left testimonial marquee. The track holds the list
+   twice, so translating by -50% loops without a visible seam. */
+@keyframes marquee-rtl {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee-rtl 45s linear infinite;
+}
+
+.marquee:hover .marquee-track {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  /* Marquee falls back to a static, manually scrollable row. */
+  .marquee {
+    overflow-x: auto;
+  }
+
+  .marquee-track {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

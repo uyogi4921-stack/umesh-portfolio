@@ -1,0 +1,87 @@
+{
+  "profile": {
+    "name": "Umesh Yogi",
+    "shortName": "Umesh",
+    "tagline": "I build AI products, full-stack web apps, and brands — shipping fast and learning faster.",
+    "role": "Builder · Business Student",
+    "specialization": "Full-Stack Development · AI Products · Digital Marketing",
+    "location": "Gujarat, India",
+    "yearsOfExperience": "2+",
+    "bio": "I'm a 19-year-old builder from Gujarat, starting my Bachelor in Business Management & Technology at Tetr College of Business in 2026. I've shipped 10+ full-stack web applications — from a gamified fintech platform (Finvest AI) to AI agents like J.A.R.V.I.S. and Callio — while heading social media marketing at Sai Villa DreamHouse, where my campaigns generated 176K+ views in 90 days. I work at the intersection of code, business, and AI, with a long-term ambition in investment banking.",
+    "avatarImage": "/hero-avatar.jpg",
+    "avatarVideo": "/hero-avatar.mp4",
+    "social": {
+      "github": "https://github.com/uyogi4921-stack",
+      "linkedin": "https://linkedin.com/in/umesh-yogi-653b10333",
+      "instagram": "",
+      "email": "uyogi1310@gmail.com",
+      "phone": "+91 97370 55600",
+      "website": ""
+    }
+  },
+  "skills": {
+    "categories": [
+      { "name": "Product & Development", "items": ["Next.js", "React", "TypeScript", "Supabase", "PostgreSQL", "Vercel", "GitHub", "REST APIs", "Tailwind CSS", "Shadcn UI"] },
+      { "name": "AI & Design Tools", "items": ["Claude", "Claude Code", "Cursor", "v0", "Gemini", "Figma", "Prompt Engineering"] },
+      { "name": "Business & Marketing", "items": ["Social Media Marketing", "Digital Marketing", "Content Strategy", "Brand Management", "Lead Generation"] },
+      { "name": "Finance & Markets", "items": ["Stock Market Fundamentals", "Valuation Basics", "Trading", "SEBI Frameworks", "Investor Awareness"] }
+    ]
+  },
+  "experience": [
+    {
+      "company": "Sai Villa DreamHouse Pvt. Ltd.",
+      "role": "Head of Social Media Marketing",
+      "period": "Mar 2025 — Present",
+      "location": "Palanpur, Gujarat",
+      "summary": "Own the full digital marketing strategy for a real estate firm across Instagram and Facebook.",
+      "highlights": [
+        "Generated 176,462 total views in 90 days (70% organic / 30% paid), reaching 101,900+ unique accounts — a 12.1% audience reach increase",
+        "Achieved 86.4% non-follower reach; drove 62% of engagement through Reels, boosting inbound customer inquiries",
+        "Built and shipped the company website end-to-end on Next.js + Vercel"
+      ]
+    },
+    {
+      "company": "Finvest AI",
+      "role": "Founder",
+      "period": "2026 — Present",
+      "location": "India",
+      "summary": "Building a gamified investing-education platform for Indian Gen Z.",
+      "highlights": [
+        "Conceptualised and shipped a fintech platform with gamification, AI coaching, and SEBI-aligned financial literacy modules",
+        "Built quiz-based learning, portfolio simulations, achievement streaks and personalised AI feedback",
+        "Developed the full product, pitch deck and GTM strategy independently — Next.js, Supabase, Vercel"
+      ]
+    },
+    {
+      "company": "Teachnook",
+      "role": "Trader Intern",
+      "period": "2025",
+      "location": "Remote",
+      "summary": "Hands-on exposure to equity markets and portfolio thinking.",
+      "highlights": [
+        "Worked on stock market analysis, portfolio construction and market trend interpretation",
+        "Applied risk management frameworks to trading simulations",
+        "Complemented with SEBI Investor Awareness and NISM certifications"
+      ]
+    }
+  ],
+  "projects": [
+    { "id": "finvest-ai", "title": "Finvest AI", "subtitle": "Gamified investing education for Indian Gen Z", "description": "A fintech platform that teaches investing through quizzes, portfolio simulations, streaks and AI coaching. Built solo — product, code, pitch deck and GTM.", "stack": ["Next.js", "Supabase", "Vercel"], "role": "Founder & Builder", "year": "2026", "link": "https://finvest-ai-fawn.vercel.app", "image": "", "highlight": true },
+    { "id": "jarvis", "title": "J.A.R.V.I.S.", "subtitle": "Personal AI assistant", "description": "A personal AI assistant web app powered by Google Gemini 2.0 Flash with a custom conversational interface, secure API key management and rate-limit handling.", "stack": ["Next.js", "Supabase", "Gemini 2.0 Flash"], "role": "Builder", "year": "2026", "link": "https://jarvis-phi-murex.vercel.app", "image": "", "highlight": true },
+    { "id": "callio", "title": "Callio", "subtitle": "AI voice calling agent", "description": "An AI agent that greets callers, confirms details and signs off conversations autonomously — automating routine business call workflows.", "stack": ["Next.js", "Vercel", "AI"], "role": "Builder", "year": "2026", "link": "https://callio-iota.vercel.app", "image": "", "highlight": false },
+    { "id": "tetr-connect", "title": "Tetr Connect", "subtitle": "LinkedIn-style platform for Tetr students", "description": "A social community platform for Tetr College students with profiles, posts, teams and a Hackathon Hub. Full deployment including DNS and database seeding.", "stack": ["Next.js", "Neon PostgreSQL", "Vercel"], "role": "Builder", "year": "2026", "link": "https://tetr-linkedin.vercel.app", "image": "", "highlight": false },
+    { "id": "saivilla", "title": "Sai Villa Website", "subtitle": "Real estate platform", "description": "The official website for Sai Villa DreamHouse Pvt. Ltd. — listings, brand presence and lead generation for the family real estate firm.", "stack": ["Next.js", "Vercel"], "role": "Builder", "year": "2025", "link": "https://saivilla-website.vercel.app", "image": "", "highlight": false },
+    { "id": "sales-quest", "title": "Sales Quest", "subtitle": "AI-powered gamified sales training", "description": "A gamified sales-learning app with randomized drills and celebration mechanics, inspired by Harvey Specter.", "stack": ["Next.js", "Vercel", "AI"], "role": "Builder", "year": "2026", "link": "https://sales-quest-dmhh.vercel.app", "image": "", "highlight": false },
+    { "id": "suksh", "title": "Suksh Enterprise", "subtitle": "Business website", "description": "A production business site with factory photos, video content and a redesigned About section.", "stack": ["Next.js", "Vercel"], "role": "Builder", "year": "2026", "link": "https://suksh-enterprise.vercel.app", "image": "", "highlight": false },
+    { "id": "velore", "title": "Velore Quiet Lux", "subtitle": "Luxury brand website", "description": "A quiet-luxury brand site with performance-optimized hero imagery.", "stack": ["Next.js", "Vercel"], "role": "Builder", "year": "2026", "link": "https://velore-quiet-lux.vercel.app", "image": "", "highlight": false },
+    { "id": "muskverse", "title": "MuskVerse", "subtitle": "Latest shipped product", "description": "My newest deployed web product — currently in active development.", "stack": ["Next.js", "Vercel"], "role": "Builder", "year": "2026", "link": "https://muskverse-nine.vercel.app", "image": "", "highlight": false }
+  ],
+  "education": [
+    {
+      "school": "Tetr College of Business",
+      "degree": "Bachelor in Business Management & Technology",
+      "period": "Aug 2026 — Present"
+    }
+  ],
+  "testimonials": []
+}
