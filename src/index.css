@@ -56,30 +56,30 @@ section[id] {
    object-position is stepped by aspect ratio to keep the head fully in
    frame with the headline crossing at chest level. */
 .hero-portrait {
-  object-position: 50% 94%;
+  object-position: 50% 86%;
 }
 
 @media (min-aspect-ratio: 7/5) {
   .hero-portrait {
-    object-position: 50% 72%;
+    object-position: 50% 64%;
   }
 }
 
 @media (min-aspect-ratio: 8/5) {
   .hero-portrait {
-    object-position: 50% 61%;
+    object-position: 50% 53%;
   }
 }
 
 @media (min-aspect-ratio: 16/9) {
   .hero-portrait {
-    object-position: 50% 54%;
+    object-position: 50% 46%;
   }
 }
 
 @media (min-aspect-ratio: 2/1) {
   .hero-portrait {
-    object-position: 50% 46%;
+    object-position: 50% 39%;
   }
 }
 
